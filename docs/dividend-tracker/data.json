@@ -1,13 +1,13 @@
 {
-  "updated": "2026-11-02T07:14:39",
+  "updated": "2026-11-09T07:39:52",
   "exchange_rate": {
-    "USDKRW": 1343.09
+    "USDKRW": 1347.87
   },
   "summary": {
-    "ytd_total_krw": 2620515,
+    "ytd_total_krw": 2651536,
     "ytd_confirmed_krw": 0,
-    "expected_annual_krw": 3053463,
-    "this_month_krw": 120776,
+    "expected_annual_krw": 3059204,
+    "this_month_krw": 117465,
     "total_tickers": 9,
     "total_actual_records": 0
   },
@@ -24,73 +24,73 @@
         {
           "date": "2023-12-06",
           "per_share": 0.247333,
-          "after_tax_krw": 88841,
+          "after_tax_krw": 89158,
           "source": "yahoo"
         },
         {
           "date": "2024-03-20",
           "per_share": 0.203667,
-          "after_tax_krw": 73157,
+          "after_tax_krw": 73417,
           "source": "yahoo"
         },
         {
           "date": "2024-06-26",
           "per_share": 0.274667,
-          "after_tax_krw": 98660,
+          "after_tax_krw": 99011,
           "source": "yahoo"
         },
         {
           "date": "2024-09-25",
           "per_share": 0.251667,
-          "after_tax_krw": 90398,
+          "after_tax_krw": 90720,
           "source": "yahoo"
         },
         {
           "date": "2024-12-11",
           "per_share": 0.265,
-          "after_tax_krw": 95187,
+          "after_tax_krw": 95526,
           "source": "yahoo"
         },
         {
           "date": "2025-03-26",
           "per_share": 0.249,
-          "after_tax_krw": 89440,
+          "after_tax_krw": 89759,
           "source": "yahoo"
         },
         {
           "date": "2025-06-25",
           "per_share": 0.26,
-          "after_tax_krw": 93391,
+          "after_tax_krw": 93724,
           "source": "yahoo"
         },
         {
           "date": "2025-09-24",
           "per_share": 0.26,
-          "after_tax_krw": 93391,
+          "after_tax_krw": 93724,
           "source": "yahoo"
         },
         {
           "date": "2025-12-10",
           "per_share": 0.278,
-          "after_tax_krw": 99857,
+          "after_tax_krw": 100212,
           "source": "yahoo"
         },
         {
           "date": "2026-03-25",
           "per_share": 0.257,
-          "after_tax_krw": 92314,
+          "after_tax_krw": 92642,
           "source": "yahoo"
         },
         {
           "date": "2026-06-24",
           "per_share": 0.253,
-          "after_tax_krw": 90877,
+          "after_tax_krw": 91200,
           "source": "yahoo"
         },
         {
           "date": "2026-09-23",
           "per_share": 0.267,
-          "after_tax_krw": 95906,
+          "after_tax_krw": 96247,
           "source": "yahoo"
         }
       ],
@@ -98,28 +98,28 @@
         {
           "date": "2026-12-23",
           "per_share": 0.26375,
-          "after_tax_krw": 94738,
+          "after_tax_krw": 95076,
           "projected": true,
           "source": "yahoo_based"
         },
         {
           "date": "2027-03-24",
           "per_share": 0.26375,
-          "after_tax_krw": 94738,
+          "after_tax_krw": 95076,
           "projected": true,
           "source": "yahoo_based"
         },
         {
           "date": "2027-06-23",
           "per_share": 0.26375,
-          "after_tax_krw": 94738,
+          "after_tax_krw": 95076,
           "projected": true,
           "source": "yahoo_based"
         },
         {
           "date": "2027-09-22",
           "per_share": 0.26375,
-          "after_tax_krw": 94738,
+          "after_tax_krw": 95076,
           "projected": true,
           "source": "yahoo_based"
         }
@@ -137,211 +137,211 @@
         {
           "date": "2023-12-01",
           "per_share": 0.422,
-          "after_tax_krw": 62148,
+          "after_tax_krw": 62369,
           "source": "yahoo"
         },
         {
           "date": "2023-12-28",
           "per_share": 0.392,
-          "after_tax_krw": 57730,
+          "after_tax_krw": 57935,
           "source": "yahoo"
         },
         {
           "date": "2024-02-01",
           "per_share": 0.342,
-          "after_tax_krw": 50366,
+          "after_tax_krw": 50546,
           "source": "yahoo"
         },
         {
           "date": "2024-03-01",
           "per_share": 0.38,
-          "after_tax_krw": 55963,
+          "after_tax_krw": 56162,
           "source": "yahoo"
         },
         {
           "date": "2024-04-01",
           "per_share": 0.427,
-          "after_tax_krw": 62884,
+          "after_tax_krw": 63108,
           "source": "yahoo"
         },
         {
           "date": "2024-05-01",
           "per_share": 0.431,
-          "after_tax_krw": 63473,
+          "after_tax_krw": 63699,
           "source": "yahoo"
         },
         {
           "date": "2024-06-03",
           "per_share": 0.45,
-          "after_tax_krw": 66271,
+          "after_tax_krw": 66507,
           "source": "yahoo"
         },
         {
           "date": "2024-07-01",
           "per_share": 0.421,
-          "after_tax_krw": 62001,
+          "after_tax_krw": 62221,
           "source": "yahoo"
         },
         {
           "date": "2024-08-01",
           "per_share": 0.427,
-          "after_tax_krw": 62884,
+          "after_tax_krw": 63108,
           "source": "yahoo"
         },
         {
           "date": "2024-09-03",
           "per_share": 0.557,
-          "after_tax_krw": 82029,
+          "after_tax_krw": 82321,
           "source": "yahoo"
         },
         {
           "date": "2024-10-01",
           "per_share": 0.551,
-          "after_tax_krw": 81146,
+          "after_tax_krw": 81434,
           "source": "yahoo"
         },
         {
           "date": "2024-11-01",
           "per_share": 0.494,
-          "after_tax_krw": 72751,
+          "after_tax_krw": 73010,
           "source": "yahoo"
         },
         {
           "date": "2024-12-02",
           "per_share": 0.508,
-          "after_tax_krw": 74813,
+          "after_tax_krw": 75079,
           "source": "yahoo"
         },
         {
           "date": "2024-12-31",
           "per_share": 0.456,
-          "after_tax_krw": 67155,
+          "after_tax_krw": 67394,
           "source": "yahoo"
         },
         {
           "date": "2025-02-03",
           "per_share": 0.45,
-          "after_tax_krw": 66271,
+          "after_tax_krw": 66507,
           "source": "yahoo"
         },
         {
           "date": "2025-03-03",
           "per_share": 0.482,
-          "after_tax_krw": 70984,
+          "after_tax_krw": 71237,
           "source": "yahoo"
         },
         {
           "date": "2025-04-01",
           "per_share": 0.541,
-          "after_tax_krw": 79673,
+          "after_tax_krw": 79957,
           "source": "yahoo"
         },
         {
           "date": "2025-05-01",
           "per_share": 0.598,
-          "after_tax_krw": 88067,
+          "after_tax_krw": 88381,
           "source": "yahoo"
         },
         {
           "date": "2025-06-02",
           "per_share": 0.621,
-          "after_tax_krw": 91455,
+          "after_tax_krw": 91780,
           "source": "yahoo"
         },
         {
           "date": "2025-07-01",
           "per_share": 0.494,
-          "after_tax_krw": 72751,
+          "after_tax_krw": 73010,
           "source": "yahoo"
         },
         {
           "date": "2025-08-01",
           "per_share": 0.444,
-          "after_tax_krw": 65388,
+          "after_tax_krw": 65621,
           "source": "yahoo"
         },
         {
           "date": "2025-09-02",
           "per_share": 0.442,
-          "after_tax_krw": 65093,
+          "after_tax_krw": 65325,
           "source": "yahoo"
         },
         {
           "date": "2025-10-01",
           "per_share": 0.446,
-          "after_tax_krw": 65682,
+          "after_tax_krw": 65916,
           "source": "yahoo"
         },
         {
           "date": "2025-11-03",
           "per_share": 0.476,
-          "after_tax_krw": 70100,
+          "after_tax_krw": 70350,
           "source": "yahoo"
         },
         {
           "date": "2025-12-01",
           "per_share": 0.553,
-          "after_tax_krw": 81440,
+          "after_tax_krw": 81730,
           "source": "yahoo"
         },
         {
           "date": "2025-12-31",
           "per_share": 0.576,
-          "after_tax_krw": 84827,
+          "after_tax_krw": 85129,
           "source": "yahoo"
         },
         {
           "date": "2026-02-02",
           "per_share": 0.466,
-          "after_tax_krw": 68628,
+          "after_tax_krw": 68872,
           "source": "yahoo"
         },
         {
           "date": "2026-03-02",
           "per_share": 0.509,
-          "after_tax_krw": 74960,
+          "after_tax_krw": 75227,
           "source": "yahoo"
         },
         {
           "date": "2026-04-01",
           "per_share": 0.559,
-          "after_tax_krw": 82324,
+          "after_tax_krw": 82617,
           "source": "yahoo"
         },
         {
           "date": "2026-05-01",
           "per_share": 0.591,
-          "after_tax_krw": 87036,
+          "after_tax_krw": 87346,
           "source": "yahoo"
         },
         {
           "date": "2026-06-01",
           "per_share": 0.564,
-          "after_tax_krw": 83060,
+          "after_tax_krw": 83356,
           "source": "yahoo"
         },
         {
           "date": "2026-07-01",
           "per_share": 0.637,
-          "after_tax_krw": 93811,
+          "after_tax_krw": 94145,
           "source": "yahoo"
         },
         {
           "date": "2026-08-03",
           "per_share": 0.705,
-          "after_tax_krw": 103825,
+          "after_tax_krw": 104195,
           "source": "yahoo"
         },
         {
           "date": "2026-09-01",
           "per_share": 0.683,
-          "after_tax_krw": 100585,
+          "after_tax_krw": 100943,
           "source": "yahoo"
         },
         {
           "date": "2026-10-01",
           "per_share": 0.567,
-          "after_tax_krw": 83502,
+          "after_tax_krw": 83799,
           "source": "yahoo"
         }
       ],
@@ -349,98 +349,98 @@
         {
           "date": "2026-10-31",
           "per_share": 0.648,
-          "after_tax_krw": 95431,
+          "after_tax_krw": 95770,
           "projected": true,
           "source": "yahoo_based"
         },
         {
           "date": "2026-11-30",
           "per_share": 0.648,
-          "after_tax_krw": 95431,
+          "after_tax_krw": 95770,
           "projected": true,
           "source": "yahoo_based"
         },
         {
           "date": "2026-12-30",
           "per_share": 0.648,
-          "after_tax_krw": 95431,
+          "after_tax_krw": 95770,
           "projected": true,
           "source": "yahoo_based"
         },
         {
           "date": "2027-01-29",
           "per_share": 0.648,
-          "after_tax_krw": 95431,
+          "after_tax_krw": 95770,
           "projected": true,
           "source": "yahoo_based"
         },
         {
           "date": "2027-02-28",
           "per_share": 0.648,
-          "after_tax_krw": 95431,
+          "after_tax_krw": 95770,
           "projected": true,
           "source": "yahoo_based"
         },
         {
           "date": "2027-03-30",
           "per_share": 0.648,
-          "after_tax_krw": 95431,
+          "after_tax_krw": 95770,
           "projected": true,
           "source": "yahoo_based"
         },
         {
           "date": "2027-04-29",
           "per_share": 0.648,
-          "after_tax_krw": 95431,
+          "after_tax_krw": 95770,
           "projected": true,
           "source": "yahoo_based"
         },
         {
           "date": "2027-05-29",
           "per_share": 0.648,
-          "after_tax_krw": 95431,
+          "after_tax_krw": 95770,
           "projected": true,
           "source": "yahoo_based"
         },
         {
           "date": "2027-06-28",
           "per_share": 0.648,
-          "after_tax_krw": 95431,
+          "after_tax_krw": 95770,
           "projected": true,
           "source": "yahoo_based"
         },
         {
           "date": "2027-07-28",
           "per_share": 0.648,
-          "after_tax_krw": 95431,
+          "after_tax_krw": 95770,
           "projected": true,
           "source": "yahoo_based"
         },
         {
           "date": "2027-08-27",
           "per_share": 0.648,
-          "after_tax_krw": 95431,
+          "after_tax_krw": 95770,
           "projected": true,
           "source": "yahoo_based"
         },
         {
           "date": "2027-09-26",
           "per_share": 0.648,
-          "after_tax_krw": 95431,
+          "after_tax_krw": 95770,
           "projected": true,
           "source": "yahoo_based"
         },
         {
           "date": "2027-10-26",
           "per_share": 0.648,
-          "after_tax_krw": 95431,
+          "after_tax_krw": 95770,
           "projected": true,
           "source": "yahoo_based"
         },
         {
           "date": "2027-11-25",
           "per_share": 0.648,
-          "after_tax_krw": 95431,
+          "after_tax_krw": 95770,
           "projected": true,
           "source": "yahoo_based"
         }
@@ -458,687 +458,693 @@
         {
           "date": "2024-03-14",
           "per_share": 10.65,
-          "after_tax_krw": 644391,
+          "after_tax_krw": 646684,
           "source": "yahoo"
         },
         {
           "date": "2024-04-17",
           "per_share": 14.17,
-          "after_tax_krw": 857373,
+          "after_tax_krw": 860424,
           "source": "yahoo"
         },
         {
           "date": "2024-05-15",
           "per_share": 12.78,
-          "after_tax_krw": 773269,
+          "after_tax_krw": 776021,
           "source": "yahoo"
         },
         {
           "date": "2024-06-14",
           "per_share": 11.34,
-          "after_tax_krw": 686140,
+          "after_tax_krw": 688582,
           "source": "yahoo"
         },
         {
           "date": "2024-07-17",
           "per_share": 9.95,
-          "after_tax_krw": 602037,
+          "after_tax_krw": 604179,
           "source": "yahoo"
         },
         {
           "date": "2024-08-15",
           "per_share": 7.8,
-          "after_tax_krw": 471948,
+          "after_tax_krw": 473628,
           "source": "yahoo"
         },
         {
           "date": "2024-09-19",
           "per_share": 9.83,
-          "after_tax_krw": 594776,
+          "after_tax_krw": 596893,
           "source": "yahoo"
         },
         {
           "date": "2024-10-17",
           "per_share": 8.27,
-          "after_tax_krw": 500386,
+          "after_tax_krw": 502167,
           "source": "yahoo"
         },
         {
           "date": "2024-11-14",
           "per_share": 8.31,
-          "after_tax_krw": 502807,
+          "after_tax_krw": 504596,
           "source": "yahoo"
         },
         {
           "date": "2024-12-12",
           "per_share": 7.09,
-          "after_tax_krw": 428989,
+          "after_tax_krw": 430516,
           "source": "yahoo"
         },
         {
           "date": "2025-01-08",
           "per_share": 5.72,
-          "after_tax_krw": 346095,
+          "after_tax_krw": 347327,
           "source": "yahoo"
         },
         {
           "date": "2025-02-06",
           "per_share": 5.37,
-          "after_tax_krw": 324918,
+          "after_tax_krw": 326075,
           "source": "yahoo"
         },
         {
           "date": "2025-03-06",
           "per_share": 4.65,
-          "after_tax_krw": 281354,
+          "after_tax_krw": 282355,
           "source": "yahoo"
         },
         {
           "date": "2025-03-13",
           "per_share": 1.03,
-          "after_tax_krw": 62321,
+          "after_tax_krw": 62543,
           "source": "yahoo"
         },
         {
           "date": "2025-03-20",
           "per_share": 0.98,
-          "after_tax_krw": 59296,
+          "after_tax_krw": 59507,
           "source": "yahoo"
         },
         {
           "date": "2025-03-27",
           "per_share": 0.99,
-          "after_tax_krw": 59901,
+          "after_tax_krw": 60114,
           "source": "yahoo"
         },
         {
           "date": "2025-04-03",
           "per_share": 0.92,
-          "after_tax_krw": 55666,
+          "after_tax_krw": 55864,
           "source": "yahoo"
         },
         {
           "date": "2025-04-10",
           "per_share": 0.82,
-          "after_tax_krw": 49615,
+          "after_tax_krw": 49792,
           "source": "yahoo"
         },
         {
           "date": "2025-04-17",
           "per_share": 0.85,
-          "after_tax_krw": 51430,
+          "after_tax_krw": 51613,
           "source": "yahoo"
         },
         {
           "date": "2025-04-24",
           "per_share": 0.84,
-          "after_tax_krw": 50825,
+          "after_tax_krw": 51006,
           "source": "yahoo"
         },
         {
           "date": "2025-05-01",
           "per_share": 0.94,
-          "after_tax_krw": 56876,
+          "after_tax_krw": 57078,
           "source": "yahoo"
         },
         {
           "date": "2025-05-08",
           "per_share": 1.18,
-          "after_tax_krw": 71397,
+          "after_tax_krw": 71651,
           "source": "yahoo"
         },
         {
           "date": "2025-05-15",
           "per_share": 1.06,
-          "after_tax_krw": 64137,
+          "after_tax_krw": 64365,
           "source": "yahoo"
         },
         {
           "date": "2025-05-22",
           "per_share": 0.98,
-          "after_tax_krw": 59296,
+          "after_tax_krw": 59507,
           "source": "yahoo"
         },
         {
           "date": "2025-05-29",
           "per_share": 0.95,
-          "after_tax_krw": 57481,
+          "after_tax_krw": 57685,
           "source": "yahoo"
         },
         {
           "date": "2025-06-05",
           "per_share": 0.95,
-          "after_tax_krw": 57481,
+          "after_tax_krw": 57685,
           "source": "yahoo"
         },
         {
           "date": "2025-06-12",
           "per_share": 0.95,
-          "after_tax_krw": 57481,
+          "after_tax_krw": 57685,
           "source": "yahoo"
         },
         {
           "date": "2025-06-20",
           "per_share": 0.88,
-          "after_tax_krw": 53245,
+          "after_tax_krw": 53435,
           "source": "yahoo"
         },
         {
           "date": "2025-06-26",
           "per_share": 0.92,
-          "after_tax_krw": 55666,
+          "after_tax_krw": 55864,
           "source": "yahoo"
         },
         {
           "date": "2025-07-03",
           "per_share": 0.95,
-          "after_tax_krw": 57481,
+          "after_tax_krw": 57685,
           "source": "yahoo"
         },
         {
           "date": "2025-07-10",
           "per_share": 0.96,
-          "after_tax_krw": 58086,
+          "after_tax_krw": 58293,
           "source": "yahoo"
         },
         {
           "date": "2025-07-17",
           "per_share": 1.04,
-          "after_tax_krw": 62926,
+          "after_tax_krw": 63150,
           "source": "yahoo"
         },
         {
           "date": "2025-07-24",
           "per_share": 1.03,
-          "after_tax_krw": 62321,
+          "after_tax_krw": 62543,
           "source": "yahoo"
         },
         {
           "date": "2025-07-31",
           "per_share": 1.01,
-          "after_tax_krw": 61111,
+          "after_tax_krw": 61329,
           "source": "yahoo"
         },
         {
           "date": "2025-08-07",
           "per_share": 1.0,
-          "after_tax_krw": 60506,
+          "after_tax_krw": 60722,
           "source": "yahoo"
         },
         {
           "date": "2025-08-14",
           "per_share": 1.01,
-          "after_tax_krw": 61111,
+          "after_tax_krw": 61329,
           "source": "yahoo"
         },
         {
           "date": "2025-08-21",
           "per_share": 1.0,
-          "after_tax_krw": 60506,
+          "after_tax_krw": 60722,
           "source": "yahoo"
         },
         {
           "date": "2025-08-28",
           "per_share": 0.95,
-          "after_tax_krw": 57481,
+          "after_tax_krw": 57685,
           "source": "yahoo"
         },
         {
           "date": "2025-09-04",
           "per_share": 0.9,
-          "after_tax_krw": 54456,
+          "after_tax_krw": 54649,
           "source": "yahoo"
         },
         {
           "date": "2025-09-11",
           "per_share": 0.93,
-          "after_tax_krw": 56271,
+          "after_tax_krw": 56471,
           "source": "yahoo"
         },
         {
           "date": "2025-09-18",
           "per_share": 0.93,
-          "after_tax_krw": 56271,
+          "after_tax_krw": 56471,
           "source": "yahoo"
         },
         {
           "date": "2025-09-25",
           "per_share": 0.92,
-          "after_tax_krw": 55666,
+          "after_tax_krw": 55864,
           "source": "yahoo"
         },
         {
           "date": "2025-10-02",
           "per_share": 0.91,
-          "after_tax_krw": 55061,
+          "after_tax_krw": 55257,
           "source": "yahoo"
         },
         {
           "date": "2025-10-09",
           "per_share": 0.9,
-          "after_tax_krw": 54456,
+          "after_tax_krw": 54649,
           "source": "yahoo"
         },
         {
           "date": "2025-10-15",
           "per_share": 0.91,
-          "after_tax_krw": 55061,
+          "after_tax_krw": 55257,
           "source": "yahoo"
         },
         {
           "date": "2025-10-22",
           "per_share": 0.9,
-          "after_tax_krw": 54456,
+          "after_tax_krw": 54649,
           "source": "yahoo"
         },
         {
           "date": "2025-10-29",
           "per_share": 0.85,
-          "after_tax_krw": 51430,
+          "after_tax_krw": 51613,
           "source": "yahoo"
         },
         {
           "date": "2025-11-05",
           "per_share": 0.79,
-          "after_tax_krw": 47800,
+          "after_tax_krw": 47970,
           "source": "yahoo"
         },
         {
           "date": "2025-11-12",
           "per_share": 0.63,
-          "after_tax_krw": 38119,
+          "after_tax_krw": 38255,
           "source": "yahoo"
         },
         {
           "date": "2025-11-19",
           "per_share": 0.64,
-          "after_tax_krw": 38724,
+          "after_tax_krw": 38862,
           "source": "yahoo"
         },
         {
           "date": "2025-11-26",
           "per_share": 0.59,
-          "after_tax_krw": 35699,
+          "after_tax_krw": 35826,
           "source": "yahoo"
         },
         {
           "date": "2025-12-03",
           "per_share": 0.588,
-          "after_tax_krw": 35578,
+          "after_tax_krw": 35704,
           "source": "yahoo"
         },
         {
           "date": "2025-12-10",
           "per_share": 0.546,
-          "after_tax_krw": 33036,
+          "after_tax_krw": 33154,
           "source": "yahoo"
         },
         {
           "date": "2025-12-17",
           "per_share": 0.492,
-          "after_tax_krw": 29769,
+          "after_tax_krw": 29875,
           "source": "yahoo"
         },
         {
           "date": "2025-12-24",
           "per_share": 0.571,
-          "after_tax_krw": 34549,
+          "after_tax_krw": 34672,
           "source": "yahoo"
         },
         {
           "date": "2025-12-31",
           "per_share": 0.487,
-          "after_tax_krw": 29467,
+          "after_tax_krw": 29571,
           "source": "yahoo"
         },
         {
           "date": "2026-01-07",
           "per_share": 0.471,
-          "after_tax_krw": 28498,
+          "after_tax_krw": 28600,
           "source": "yahoo"
         },
         {
           "date": "2026-01-14",
           "per_share": 0.519,
-          "after_tax_krw": 31403,
+          "after_tax_krw": 31514,
           "source": "yahoo"
         },
         {
           "date": "2026-01-21",
           "per_share": 0.505,
-          "after_tax_krw": 30556,
+          "after_tax_krw": 30664,
           "source": "yahoo"
         },
         {
           "date": "2026-01-28",
           "per_share": 0.502,
-          "after_tax_krw": 30374,
+          "after_tax_krw": 30482,
           "source": "yahoo"
         },
         {
           "date": "2026-02-04",
           "per_share": 0.454,
-          "after_tax_krw": 27470,
+          "after_tax_krw": 27568,
           "source": "yahoo"
         },
         {
           "date": "2026-02-11",
           "per_share": 0.451,
-          "after_tax_krw": 27288,
+          "after_tax_krw": 27385,
           "source": "yahoo"
         },
         {
           "date": "2026-02-18",
           "per_share": 0.436,
-          "after_tax_krw": 26381,
+          "after_tax_krw": 26475,
           "source": "yahoo"
         },
         {
           "date": "2026-02-25",
           "per_share": 0.475,
-          "after_tax_krw": 28740,
+          "after_tax_krw": 28843,
           "source": "yahoo"
         },
         {
           "date": "2026-03-04",
           "per_share": 0.48,
-          "after_tax_krw": 29043,
+          "after_tax_krw": 29146,
           "source": "yahoo"
         },
         {
           "date": "2026-03-11",
           "per_share": 0.416,
-          "after_tax_krw": 25171,
+          "after_tax_krw": 25260,
           "source": "yahoo"
         },
         {
           "date": "2026-03-18",
           "per_share": 0.407,
-          "after_tax_krw": 24626,
+          "after_tax_krw": 24714,
           "source": "yahoo"
         },
         {
           "date": "2026-03-25",
           "per_share": 0.432,
-          "after_tax_krw": 26139,
+          "after_tax_krw": 26232,
           "source": "yahoo"
         },
         {
           "date": "2026-04-01",
           "per_share": 0.372,
-          "after_tax_krw": 22508,
+          "after_tax_krw": 22588,
           "source": "yahoo"
         },
         {
           "date": "2026-04-08",
           "per_share": 0.42,
-          "after_tax_krw": 25413,
+          "after_tax_krw": 25503,
           "source": "yahoo"
         },
         {
           "date": "2026-04-15",
           "per_share": 0.397,
-          "after_tax_krw": 24021,
+          "after_tax_krw": 24106,
           "source": "yahoo"
         },
         {
           "date": "2026-04-22",
           "per_share": 0.437,
-          "after_tax_krw": 26441,
+          "after_tax_krw": 26535,
           "source": "yahoo"
         },
         {
           "date": "2026-04-29",
           "per_share": 0.403,
-          "after_tax_krw": 24384,
+          "after_tax_krw": 24471,
           "source": "yahoo"
         },
         {
           "date": "2026-05-06",
           "per_share": 0.4,
-          "after_tax_krw": 24202,
+          "after_tax_krw": 24289,
           "source": "yahoo"
         },
         {
           "date": "2026-05-13",
           "per_share": 0.405,
-          "after_tax_krw": 24505,
+          "after_tax_krw": 24592,
           "source": "yahoo"
         },
         {
           "date": "2026-05-20",
           "per_share": 0.395,
-          "after_tax_krw": 23900,
+          "after_tax_krw": 23985,
           "source": "yahoo"
         },
         {
           "date": "2026-05-27",
           "per_share": 0.395,
-          "after_tax_krw": 23900,
+          "after_tax_krw": 23985,
           "source": "yahoo"
         },
         {
           "date": "2026-06-03",
           "per_share": 0.396,
-          "after_tax_krw": 23960,
+          "after_tax_krw": 24046,
           "source": "yahoo"
         },
         {
           "date": "2026-06-10",
           "per_share": 0.349,
-          "after_tax_krw": 21117,
+          "after_tax_krw": 21192,
           "source": "yahoo"
         },
         {
           "date": "2026-06-17",
           "per_share": 0.39,
-          "after_tax_krw": 23597,
+          "after_tax_krw": 23681,
           "source": "yahoo"
         },
         {
           "date": "2026-06-24",
           "per_share": 0.382,
-          "after_tax_krw": 23113,
+          "after_tax_krw": 23196,
           "source": "yahoo"
         },
         {
           "date": "2026-07-01",
           "per_share": 0.341,
-          "after_tax_krw": 20633,
+          "after_tax_krw": 20706,
           "source": "yahoo"
         },
         {
           "date": "2026-07-08",
           "per_share": 0.338,
-          "after_tax_krw": 20451,
+          "after_tax_krw": 20524,
           "source": "yahoo"
         },
         {
           "date": "2026-07-15",
           "per_share": 0.33,
-          "after_tax_krw": 19967,
+          "after_tax_krw": 20038,
           "source": "yahoo"
         },
         {
           "date": "2026-07-22",
           "per_share": 0.318,
-          "after_tax_krw": 19241,
+          "after_tax_krw": 19309,
           "source": "yahoo"
         },
         {
           "date": "2026-07-29",
           "per_share": 0.31,
-          "after_tax_krw": 18757,
+          "after_tax_krw": 18824,
           "source": "yahoo"
         },
         {
           "date": "2026-08-05",
           "per_share": 0.308,
-          "after_tax_krw": 18636,
+          "after_tax_krw": 18702,
           "source": "yahoo"
         },
         {
           "date": "2026-08-12",
           "per_share": 0.318,
-          "after_tax_krw": 19241,
+          "after_tax_krw": 19309,
           "source": "yahoo"
         },
         {
           "date": "2026-08-19",
           "per_share": 0.32,
-          "after_tax_krw": 19362,
+          "after_tax_krw": 19431,
           "source": "yahoo"
         },
         {
           "date": "2026-08-26",
           "per_share": 0.308,
-          "after_tax_krw": 18636,
+          "after_tax_krw": 18702,
           "source": "yahoo"
         },
         {
           "date": "2026-09-02",
           "per_share": 0.305,
-          "after_tax_krw": 18454,
+          "after_tax_krw": 18520,
           "source": "yahoo"
         },
         {
           "date": "2026-09-09",
           "per_share": 0.304,
-          "after_tax_krw": 18394,
+          "after_tax_krw": 18459,
           "source": "yahoo"
         },
         {
           "date": "2026-09-16",
           "per_share": 0.297,
-          "after_tax_krw": 17970,
+          "after_tax_krw": 18034,
           "source": "yahoo"
         },
         {
           "date": "2026-09-23",
           "per_share": 0.306,
-          "after_tax_krw": 18515,
+          "after_tax_krw": 18581,
           "source": "yahoo"
         },
         {
           "date": "2026-09-30",
           "per_share": 0.294,
-          "after_tax_krw": 17789,
+          "after_tax_krw": 17852,
           "source": "yahoo"
         },
         {
           "date": "2026-10-07",
           "per_share": 0.302,
-          "after_tax_krw": 18273,
+          "after_tax_krw": 18338,
           "source": "yahoo"
         },
         {
           "date": "2026-10-14",
           "per_share": 0.296,
-          "after_tax_krw": 17910,
+          "after_tax_krw": 17974,
           "source": "yahoo"
         },
         {
           "date": "2026-10-21",
           "per_share": 0.277,
-          "after_tax_krw": 16760,
+          "after_tax_krw": 16820,
           "source": "yahoo"
         },
         {
           "date": "2026-10-28",
           "per_share": 0.265,
-          "after_tax_krw": 16034,
+          "after_tax_krw": 16091,
+          "source": "yahoo"
+        },
+        {
+          "date": "2026-11-04",
+          "per_share": 0.247,
+          "after_tax_krw": 14998,
           "source": "yahoo"
         }
       ],
       "dividends_projected": [
         {
-          "date": "2026-11-27",
-          "per_share": 0.285,
-          "after_tax_krw": 17244,
+          "date": "2026-12-04",
+          "per_share": 0.27125,
+          "after_tax_krw": 16471,
           "projected": true,
           "source": "yahoo_based"
         },
         {
-          "date": "2026-12-27",
-          "per_share": 0.285,
-          "after_tax_krw": 17244,
+          "date": "2027-01-03",
+          "per_share": 0.27125,
+          "after_tax_krw": 16471,
           "projected": true,
           "source": "yahoo_based"
         },
         {
-          "date": "2027-01-26",
-          "per_share": 0.285,
-          "after_tax_krw": 17244,
+          "date": "2027-02-02",
+          "per_share": 0.27125,
+          "after_tax_krw": 16471,
           "projected": true,
           "source": "yahoo_based"
         },
         {
-          "date": "2027-02-25",
-          "per_share": 0.285,
-          "after_tax_krw": 17244,
+          "date": "2027-03-04",
+          "per_share": 0.27125,
+          "after_tax_krw": 16471,
           "projected": true,
           "source": "yahoo_based"
         },
         {
-          "date": "2027-03-27",
-          "per_share": 0.285,
-          "after_tax_krw": 17244,
+          "date": "2027-04-03",
+          "per_share": 0.27125,
+          "after_tax_krw": 16471,
           "projected": true,
           "source": "yahoo_based"
         },
         {
-          "date": "2027-04-26",
-          "per_share": 0.285,
-          "after_tax_krw": 17244,
+          "date": "2027-05-03",
+          "per_share": 0.27125,
+          "after_tax_krw": 16471,
           "projected": true,
           "source": "yahoo_based"
         },
         {
-          "date": "2027-05-26",
-          "per_share": 0.285,
-          "after_tax_krw": 17244,
+          "date": "2027-06-02",
+          "per_share": 0.27125,
+          "after_tax_krw": 16471,
           "projected": true,
           "source": "yahoo_based"
         },
         {
-          "date": "2027-06-25",
-          "per_share": 0.285,
-          "after_tax_krw": 17244,
+          "date": "2027-07-02",
+          "per_share": 0.27125,
+          "after_tax_krw": 16471,
           "projected": true,
           "source": "yahoo_based"
         },
         {
-          "date": "2027-07-25",
-          "per_share": 0.285,
-          "after_tax_krw": 17244,
+          "date": "2027-08-01",
+          "per_share": 0.27125,
+          "after_tax_krw": 16471,
           "projected": true,
           "source": "yahoo_based"
         },
         {
-          "date": "2027-08-24",
-          "per_share": 0.285,
-          "after_tax_krw": 17244,
+          "date": "2027-08-31",
+          "per_share": 0.27125,
+          "after_tax_krw": 16471,
           "projected": true,
           "source": "yahoo_based"
         },
         {
-          "date": "2027-09-23",
-          "per_share": 0.285,
-          "after_tax_krw": 17244,
+          "date": "2027-09-30",
+          "per_share": 0.27125,
+          "after_tax_krw": 16471,
           "projected": true,
           "source": "yahoo_based"
         },
         {
-          "date": "2027-10-23",
-          "per_share": 0.285,
-          "after_tax_krw": 17244,
+          "date": "2027-10-30",
+          "per_share": 0.27125,
+          "after_tax_krw": 16471,
           "projected": true,
           "source": "yahoo_based"
         },
         {
-          "date": "2027-11-22",
-          "per_share": 0.285,
-          "after_tax_krw": 17244,
+          "date": "2027-11-29",
+          "per_share": 0.27125,
+          "after_tax_krw": 16471,
           "projected": true,
           "source": "yahoo_based"
         }
@@ -1156,61 +1162,61 @@
         {
           "date": "2024-06-10",
           "per_share": 0.2,
-          "after_tax_krw": 1142,
+          "after_tax_krw": 1146,
           "source": "yahoo"
         },
         {
           "date": "2024-09-09",
           "per_share": 0.2,
-          "after_tax_krw": 1142,
+          "after_tax_krw": 1146,
           "source": "yahoo"
         },
         {
           "date": "2024-12-09",
           "per_share": 0.2,
-          "after_tax_krw": 1142,
+          "after_tax_krw": 1146,
           "source": "yahoo"
         },
         {
           "date": "2025-03-10",
           "per_share": 0.2,
-          "after_tax_krw": 1142,
+          "after_tax_krw": 1146,
           "source": "yahoo"
         },
         {
           "date": "2025-06-09",
           "per_share": 0.21,
-          "after_tax_krw": 1199,
+          "after_tax_krw": 1203,
           "source": "yahoo"
         },
         {
           "date": "2025-09-08",
           "per_share": 0.21,
-          "after_tax_krw": 1199,
+          "after_tax_krw": 1203,
           "source": "yahoo"
         },
         {
           "date": "2025-12-08",
           "per_share": 0.21,
-          "after_tax_krw": 1199,
+          "after_tax_krw": 1203,
           "source": "yahoo"
         },
         {
           "date": "2026-03-09",
           "per_share": 0.21,
-          "after_tax_krw": 1199,
+          "after_tax_krw": 1203,
           "source": "yahoo"
         },
         {
           "date": "2026-06-08",
           "per_share": 0.22,
-          "after_tax_krw": 1256,
+          "after_tax_krw": 1260,
           "source": "yahoo"
         },
         {
           "date": "2026-09-04",
           "per_share": 0.22,
-          "after_tax_krw": 1256,
+          "after_tax_krw": 1260,
           "source": "yahoo"
         }
       ],
@@ -1218,28 +1224,35 @@
         {
           "date": "2026-12-04",
           "per_share": 0.215,
-          "after_tax_krw": 1227,
+          "after_tax_krw": 1232,
           "projected": true,
           "source": "yahoo_based"
         },
         {
           "date": "2027-03-05",
           "per_share": 0.215,
-          "after_tax_krw": 1227,
+          "after_tax_krw": 1232,
           "projected": true,
           "source": "yahoo_based"
         },
         {
           "date": "2027-06-04",
           "per_share": 0.215,
-          "after_tax_krw": 1227,
+          "after_tax_krw": 1232,
           "projected": true,
           "source": "yahoo_based"
         },
         {
           "date": "2027-09-03",
           "per_share": 0.215,
-          "after_tax_krw": 1227,
+          "after_tax_krw": 1232,
+          "projected": true,
+          "source": "yahoo_based"
+        },
+        {
+          "date": "2027-12-03",
+          "per_share": 0.215,
+          "after_tax_krw": 1232,
           "projected": true,
           "source": "yahoo_based"
         }
@@ -1255,569 +1268,569 @@
       "accuracy_pct": null,
       "dividends_history": [
         {
-          "date": "2023-11-08",
-          "per_share": 10.78,
-          "after_tax_krw": 430736,
-          "source": "yahoo"
-        },
-        {
           "date": "2023-12-07",
           "per_share": 24.62,
-          "after_tax_krw": 983740,
+          "after_tax_krw": 987241,
           "source": "yahoo"
         },
         {
           "date": "2024-01-05",
           "per_share": 26.93,
-          "after_tax_krw": 1076040,
+          "after_tax_krw": 1079870,
           "source": "yahoo"
         },
         {
           "date": "2024-02-07",
           "per_share": 10.75,
-          "after_tax_krw": 429537,
+          "after_tax_krw": 431066,
           "source": "yahoo"
         },
         {
           "date": "2024-03-06",
           "per_share": 16.62,
-          "after_tax_krw": 664084,
+          "after_tax_krw": 666448,
           "source": "yahoo"
         },
         {
           "date": "2024-04-04",
           "per_share": 27.94,
-          "after_tax_krw": 1116397,
+          "after_tax_krw": 1120370,
           "source": "yahoo"
         },
         {
           "date": "2024-05-06",
           "per_share": 22.81,
-          "after_tax_krw": 911417,
+          "after_tax_krw": 914661,
           "source": "yahoo"
         },
         {
           "date": "2024-06-06",
           "per_share": 16.98,
-          "after_tax_krw": 678469,
+          "after_tax_krw": 680883,
           "source": "yahoo"
         },
         {
           "date": "2024-07-05",
           "per_share": 15.73,
-          "after_tax_krw": 628522,
+          "after_tax_krw": 630759,
           "source": "yahoo"
         },
         {
           "date": "2024-08-07",
           "per_share": 10.06,
-          "after_tax_krw": 401967,
+          "after_tax_krw": 403397,
           "source": "yahoo"
         },
         {
           "date": "2024-09-06",
           "per_share": 10.43,
-          "after_tax_krw": 416751,
+          "after_tax_krw": 418234,
           "source": "yahoo"
         },
         {
           "date": "2024-10-17",
           "per_share": 11.1,
-          "after_tax_krw": 443522,
+          "after_tax_krw": 445100,
           "source": "yahoo"
         },
         {
           "date": "2024-11-14",
           "per_share": 20.23,
-          "after_tax_krw": 808329,
+          "after_tax_krw": 811205,
           "source": "yahoo"
         },
         {
           "date": "2024-12-12",
           "per_share": 13.39,
-          "after_tax_krw": 535023,
+          "after_tax_krw": 536927,
           "source": "yahoo"
         },
         {
           "date": "2025-01-08",
           "per_share": 8.34,
-          "after_tax_krw": 333241,
+          "after_tax_krw": 334427,
           "source": "yahoo"
         },
         {
           "date": "2025-02-06",
           "per_share": 10.47,
-          "after_tax_krw": 418349,
+          "after_tax_krw": 419838,
           "source": "yahoo"
         },
         {
           "date": "2025-03-06",
           "per_share": 5.99,
-          "after_tax_krw": 239342,
+          "after_tax_krw": 240194,
           "source": "yahoo"
         },
         {
           "date": "2025-04-03",
           "per_share": 4.38,
-          "after_tax_krw": 175011,
+          "after_tax_krw": 175634,
           "source": "yahoo"
         },
         {
           "date": "2025-05-01",
           "per_share": 6.51,
-          "after_tax_krw": 260120,
+          "after_tax_krw": 261045,
           "source": "yahoo"
         },
         {
           "date": "2025-05-29",
           "per_share": 7.35,
-          "after_tax_krw": 293683,
+          "after_tax_krw": 294729,
           "source": "yahoo"
         },
         {
           "date": "2025-06-26",
           "per_share": 5.35,
-          "after_tax_krw": 213770,
+          "after_tax_krw": 214530,
           "source": "yahoo"
         },
         {
           "date": "2025-07-24",
           "per_share": 7.95,
-          "after_tax_krw": 317658,
+          "after_tax_krw": 318788,
           "source": "yahoo"
         },
         {
           "date": "2025-08-21",
           "per_share": 3.44,
-          "after_tax_krw": 137452,
+          "after_tax_krw": 137941,
           "source": "yahoo"
         },
         {
           "date": "2025-09-18",
           "per_share": 4.52,
-          "after_tax_krw": 180605,
+          "after_tax_krw": 181248,
           "source": "yahoo"
         },
         {
           "date": "2025-10-16",
           "per_share": 3.46,
-          "after_tax_krw": 138251,
+          "after_tax_krw": 138743,
           "source": "yahoo"
         },
         {
           "date": "2025-10-23",
           "per_share": 0.93,
-          "after_tax_krw": 37160,
+          "after_tax_krw": 37292,
           "source": "yahoo"
         },
         {
           "date": "2025-10-30",
           "per_share": 1.35,
-          "after_tax_krw": 53942,
+          "after_tax_krw": 54134,
           "source": "yahoo"
         },
         {
           "date": "2025-11-06",
           "per_share": 0.89,
-          "after_tax_krw": 35562,
+          "after_tax_krw": 35688,
           "source": "yahoo"
         },
         {
           "date": "2025-11-13",
           "per_share": 0.83,
-          "after_tax_krw": 33164,
+          "after_tax_krw": 33282,
           "source": "yahoo"
         },
         {
           "date": "2025-11-20",
           "per_share": 0.64,
-          "after_tax_krw": 25572,
+          "after_tax_krw": 25663,
           "source": "yahoo"
         },
         {
           "date": "2025-11-28",
           "per_share": 0.66,
-          "after_tax_krw": 26372,
+          "after_tax_krw": 26465,
           "source": "yahoo"
         },
         {
           "date": "2025-12-04",
           "per_share": 1.131,
-          "after_tax_krw": 45191,
+          "after_tax_krw": 45352,
           "source": "yahoo"
         },
         {
           "date": "2025-12-11",
           "per_share": 0.39,
-          "after_tax_krw": 15583,
+          "after_tax_krw": 15639,
           "source": "yahoo"
         },
         {
           "date": "2025-12-18",
           "per_share": 0.51,
-          "after_tax_krw": 20378,
+          "after_tax_krw": 20451,
           "source": "yahoo"
         },
         {
           "date": "2025-12-26",
           "per_share": 0.494,
-          "after_tax_krw": 19739,
+          "after_tax_krw": 19809,
           "source": "yahoo"
         },
         {
           "date": "2026-01-02",
           "per_share": 0.434,
-          "after_tax_krw": 17341,
+          "after_tax_krw": 17403,
           "source": "yahoo"
         },
         {
           "date": "2026-01-08",
           "per_share": 0.409,
-          "after_tax_krw": 16342,
+          "after_tax_krw": 16401,
           "source": "yahoo"
         },
         {
           "date": "2026-01-15",
           "per_share": 0.397,
-          "after_tax_krw": 15863,
+          "after_tax_krw": 15919,
           "source": "yahoo"
         },
         {
           "date": "2026-01-22",
           "per_share": 0.222,
-          "after_tax_krw": 8870,
+          "after_tax_krw": 8902,
           "source": "yahoo"
         },
         {
           "date": "2026-01-29",
           "per_share": 0.309,
-          "after_tax_krw": 12347,
+          "after_tax_krw": 12391,
           "source": "yahoo"
         },
         {
           "date": "2026-02-05",
           "per_share": 0.284,
-          "after_tax_krw": 11348,
+          "after_tax_krw": 11388,
           "source": "yahoo"
         },
         {
           "date": "2026-02-12",
           "per_share": 0.256,
-          "after_tax_krw": 10229,
+          "after_tax_krw": 10265,
           "source": "yahoo"
         },
         {
           "date": "2026-02-19",
           "per_share": 0.299,
-          "after_tax_krw": 11947,
+          "after_tax_krw": 11990,
           "source": "yahoo"
         },
         {
           "date": "2026-02-26",
           "per_share": 0.318,
-          "after_tax_krw": 12706,
+          "after_tax_krw": 12752,
           "source": "yahoo"
         },
         {
           "date": "2026-03-05",
           "per_share": 0.312,
-          "after_tax_krw": 12467,
+          "after_tax_krw": 12511,
           "source": "yahoo"
         },
         {
           "date": "2026-03-12",
           "per_share": 0.594,
-          "after_tax_krw": 23734,
+          "after_tax_krw": 23819,
           "source": "yahoo"
         },
         {
           "date": "2026-03-19",
           "per_share": 0.614,
-          "after_tax_krw": 24534,
+          "after_tax_krw": 24621,
           "source": "yahoo"
         },
         {
           "date": "2026-03-26",
           "per_share": 0.533,
-          "after_tax_krw": 21297,
+          "after_tax_krw": 21373,
           "source": "yahoo"
         },
         {
           "date": "2026-04-02",
           "per_share": 0.376,
-          "after_tax_krw": 15024,
+          "after_tax_krw": 15077,
           "source": "yahoo"
         },
         {
           "date": "2026-04-09",
           "per_share": 0.377,
-          "after_tax_krw": 15064,
+          "after_tax_krw": 15117,
           "source": "yahoo"
         },
         {
           "date": "2026-04-16",
           "per_share": 0.383,
-          "after_tax_krw": 15304,
+          "after_tax_krw": 15358,
           "source": "yahoo"
         },
         {
           "date": "2026-04-23",
           "per_share": 0.416,
-          "after_tax_krw": 16622,
+          "after_tax_krw": 16681,
           "source": "yahoo"
         },
         {
           "date": "2026-04-30",
           "per_share": 0.531,
-          "after_tax_krw": 21217,
+          "after_tax_krw": 21293,
           "source": "yahoo"
         },
         {
           "date": "2026-05-07",
           "per_share": 0.446,
-          "after_tax_krw": 17821,
+          "after_tax_krw": 17884,
           "source": "yahoo"
         },
         {
           "date": "2026-05-14",
           "per_share": 0.563,
-          "after_tax_krw": 22496,
+          "after_tax_krw": 22576,
           "source": "yahoo"
         },
         {
           "date": "2026-05-21",
           "per_share": 0.343,
-          "after_tax_krw": 13705,
+          "after_tax_krw": 13754,
           "source": "yahoo"
         },
         {
           "date": "2026-05-28",
           "per_share": 0.335,
-          "after_tax_krw": 13386,
+          "after_tax_krw": 13433,
           "source": "yahoo"
         },
         {
           "date": "2026-06-04",
           "per_share": 0.279,
-          "after_tax_krw": 11148,
+          "after_tax_krw": 11188,
           "source": "yahoo"
         },
         {
           "date": "2026-06-11",
           "per_share": 0.268,
-          "after_tax_krw": 10708,
+          "after_tax_krw": 10747,
           "source": "yahoo"
         },
         {
           "date": "2026-06-18",
           "per_share": 0.286,
-          "after_tax_krw": 11428,
+          "after_tax_krw": 11468,
           "source": "yahoo"
         },
         {
           "date": "2026-06-25",
           "per_share": 0.26,
-          "after_tax_krw": 10389,
+          "after_tax_krw": 10426,
           "source": "yahoo"
         },
         {
           "date": "2026-07-02",
           "per_share": 0.239,
-          "after_tax_krw": 9550,
+          "after_tax_krw": 9584,
           "source": "yahoo"
         },
         {
           "date": "2026-07-09",
           "per_share": 0.279,
-          "after_tax_krw": 11148,
+          "after_tax_krw": 11188,
           "source": "yahoo"
         },
         {
           "date": "2026-07-16",
           "per_share": 0.243,
-          "after_tax_krw": 9710,
+          "after_tax_krw": 9744,
           "source": "yahoo"
         },
         {
           "date": "2026-07-23",
           "per_share": 0.279,
-          "after_tax_krw": 11148,
+          "after_tax_krw": 11188,
           "source": "yahoo"
         },
         {
           "date": "2026-07-30",
           "per_share": 0.294,
-          "after_tax_krw": 11747,
+          "after_tax_krw": 11789,
           "source": "yahoo"
         },
         {
           "date": "2026-08-06",
           "per_share": 0.257,
-          "after_tax_krw": 10269,
+          "after_tax_krw": 10305,
           "source": "yahoo"
         },
         {
           "date": "2026-08-13",
           "per_share": 0.228,
-          "after_tax_krw": 9110,
+          "after_tax_krw": 9143,
           "source": "yahoo"
         },
         {
           "date": "2026-08-20",
           "per_share": 0.225,
-          "after_tax_krw": 8990,
+          "after_tax_krw": 9022,
           "source": "yahoo"
         },
         {
           "date": "2026-08-27",
           "per_share": 0.353,
-          "after_tax_krw": 14105,
+          "after_tax_krw": 14155,
           "source": "yahoo"
         },
         {
           "date": "2026-09-03",
           "per_share": 0.272,
-          "after_tax_krw": 10868,
+          "after_tax_krw": 10907,
           "source": "yahoo"
         },
         {
           "date": "2026-09-10",
           "per_share": 0.341,
-          "after_tax_krw": 13625,
+          "after_tax_krw": 13674,
           "source": "yahoo"
         },
         {
           "date": "2026-09-17",
           "per_share": 0.3,
-          "after_tax_krw": 11987,
+          "after_tax_krw": 12030,
           "source": "yahoo"
         },
         {
           "date": "2026-09-24",
           "per_share": 0.281,
-          "after_tax_krw": 11228,
+          "after_tax_krw": 11268,
           "source": "yahoo"
         },
         {
           "date": "2026-10-01",
           "per_share": 0.222,
-          "after_tax_krw": 8870,
+          "after_tax_krw": 8902,
           "source": "yahoo"
         },
         {
           "date": "2026-10-08",
           "per_share": 0.222,
-          "after_tax_krw": 8870,
+          "after_tax_krw": 8902,
           "source": "yahoo"
         },
         {
           "date": "2026-10-15",
           "per_share": 0.215,
-          "after_tax_krw": 8591,
+          "after_tax_krw": 8621,
           "source": "yahoo"
         },
         {
           "date": "2026-10-22",
           "per_share": 0.193,
-          "after_tax_krw": 7712,
+          "after_tax_krw": 7739,
           "source": "yahoo"
         },
         {
           "date": "2026-10-29",
           "per_share": 0.181,
-          "after_tax_krw": 7232,
+          "after_tax_krw": 7258,
+          "source": "yahoo"
+        },
+        {
+          "date": "2026-11-05",
+          "per_share": 0.167,
+          "after_tax_krw": 6697,
           "source": "yahoo"
         }
       ],
       "dividends_projected": [
         {
-          "date": "2026-11-28",
-          "per_share": 0.20275,
-          "after_tax_krw": 8101,
+          "date": "2026-12-05",
+          "per_share": 0.189,
+          "after_tax_krw": 7579,
           "projected": true,
           "source": "yahoo_based"
         },
         {
-          "date": "2026-12-28",
-          "per_share": 0.20275,
-          "after_tax_krw": 8101,
+          "date": "2027-01-04",
+          "per_share": 0.189,
+          "after_tax_krw": 7579,
           "projected": true,
           "source": "yahoo_based"
         },
         {
-          "date": "2027-01-27",
-          "per_share": 0.20275,
-          "after_tax_krw": 8101,
+          "date": "2027-02-03",
+          "per_share": 0.189,
+          "after_tax_krw": 7579,
           "projected": true,
           "source": "yahoo_based"
         },
         {
-          "date": "2027-02-26",
-          "per_share": 0.20275,
-          "after_tax_krw": 8101,
+          "date": "2027-03-05",
+          "per_share": 0.189,
+          "after_tax_krw": 7579,
           "projected": true,
           "source": "yahoo_based"
         },
         {
-          "date": "2027-03-28",
-          "per_share": 0.20275,
-          "after_tax_krw": 8101,
+          "date": "2027-04-04",
+          "per_share": 0.189,
+          "after_tax_krw": 7579,
           "projected": true,
           "source": "yahoo_based"
         },
         {
-          "date": "2027-04-27",
-          "per_share": 0.20275,
-          "after_tax_krw": 8101,
+          "date": "2027-05-04",
+          "per_share": 0.189,
+          "after_tax_krw": 7579,
           "projected": true,
           "source": "yahoo_based"
         },
         {
-          "date": "2027-05-27",
-          "per_share": 0.20275,
-          "after_tax_krw": 8101,
+          "date": "2027-06-03",
+          "per_share": 0.189,
+          "after_tax_krw": 7579,
           "projected": true,
           "source": "yahoo_based"
         },
         {
-          "date": "2027-06-26",
-          "per_share": 0.20275,
-          "after_tax_krw": 8101,
+          "date": "2027-07-03",
+          "per_share": 0.189,
+          "after_tax_krw": 7579,
           "projected": true,
           "source": "yahoo_based"
         },
         {
-          "date": "2027-07-26",
-          "per_share": 0.20275,
-          "after_tax_krw": 8101,
+          "date": "2027-08-02",
+          "per_share": 0.189,
+          "after_tax_krw": 7579,
           "projected": true,
           "source": "yahoo_based"
         },
         {
-          "date": "2027-08-25",
-          "per_share": 0.20275,
-          "after_tax_krw": 8101,
+          "date": "2027-09-01",
+          "per_share": 0.189,
+          "after_tax_krw": 7579,
           "projected": true,
           "source": "yahoo_based"
         },
         {
-          "date": "2027-09-24",
-          "per_share": 0.20275,
-          "after_tax_krw": 8101,
+          "date": "2027-10-01",
+          "per_share": 0.189,
+          "after_tax_krw": 7579,
           "projected": true,
           "source": "yahoo_based"
         },
         {
-          "date": "2027-10-24",
-          "per_share": 0.20275,
-          "after_tax_krw": 8101,
+          "date": "2027-10-31",
+          "per_share": 0.189,
+          "after_tax_krw": 7579,
           "projected": true,
           "source": "yahoo_based"
         },
         {
-          "date": "2027-11-23",
-          "per_share": 0.20275,
-          "after_tax_krw": 8101,
+          "date": "2027-11-30",
+          "per_share": 0.189,
+          "after_tax_krw": 7579,
           "projected": true,
           "source": "yahoo_based"
         }
@@ -1865,13 +1878,13 @@
         {
           "date": "2024-06-25",
           "per_share": 0.149,
-          "after_tax_krw": 170,
+          "after_tax_krw": 171,
           "source": "yahoo"
         },
         {
           "date": "2024-09-24",
           "per_share": 0.06,
-          "after_tax_krw": 68,
+          "after_tax_krw": 69,
           "source": "yahoo"
         },
         {
@@ -1901,7 +1914,7 @@
         {
           "date": "2026-09-22",
           "per_share": 0.093,
-          "after_tax_krw": 106,
+          "after_tax_krw": 107,
           "source": "yahoo"
         }
       ],
@@ -1909,14 +1922,14 @@
         {
           "date": "2027-03-23",
           "per_share": 0.059,
-          "after_tax_krw": 67,
+          "after_tax_krw": 68,
           "projected": true,
           "source": "yahoo_based"
         },
         {
           "date": "2027-09-21",
           "per_share": 0.059,
-          "after_tax_krw": 67,
+          "after_tax_krw": 68,
           "projected": true,
           "source": "yahoo_based"
         }
@@ -1934,247 +1947,247 @@
   },
   "monthly_summary": {
     "2023-12": {
-      "actual_krw": 1192531,
+      "actual_krw": 1196775,
       "projected_krw": 0,
       "confirmed_krw": 0
     },
     "2024-03": {
-      "actual_krw": 1437635,
+      "actual_krw": 1442751,
       "projected_krw": 0,
       "confirmed_krw": 0
     },
     "2024-06": {
-      "actual_krw": 1530852,
+      "actual_krw": 1536300,
       "projected_krw": 0,
       "confirmed_krw": 0
     },
     "2024-09": {
-      "actual_krw": 1185164,
+      "actual_krw": 1189383,
       "projected_krw": 0,
       "confirmed_krw": 0
     },
     "2024-12": {
-      "actual_krw": 1202397,
+      "actual_krw": 1206676,
       "projected_krw": 0,
       "confirmed_krw": 0
     },
     "2025-03": {
-      "actual_krw": 863854,
+      "actual_krw": 866929,
       "projected_krw": 0,
       "confirmed_krw": 0
     },
     "2025-06": {
-      "actual_krw": 623766,
+      "actual_krw": 625984,
       "projected_krw": 0,
       "confirmed_krw": 0
     },
     "2025-09": {
-      "actual_krw": 562963,
+      "actual_krw": 564966,
       "projected_krw": 0,
       "confirmed_krw": 0
     },
     "2025-12": {
-      "actual_krw": 530613,
+      "actual_krw": 532501,
       "projected_krw": 0,
       "confirmed_krw": 0
     },
     "2026-03": {
-      "actual_krw": 355484,
+      "actual_krw": 356748,
       "projected_krw": 0,
       "confirmed_krw": 0
     },
     "2026-06": {
-      "actual_krw": 310653,
+      "actual_krw": 311760,
       "projected_krw": 0,
       "confirmed_krw": 0
     },
     "2026-09": {
-      "actual_krw": 336683,
+      "actual_krw": 337882,
       "projected_krw": 0,
       "confirmed_krw": 0
     },
     "2026-12": {
       "actual_krw": 0,
-      "projected_krw": 216741,
+      "projected_krw": 216128,
       "confirmed_krw": 0
     },
     "2027-03": {
       "actual_krw": 0,
-      "projected_krw": 216808,
+      "projected_krw": 216196,
       "confirmed_krw": 0
     },
     "2027-06": {
       "actual_krw": 0,
-      "projected_krw": 216741,
+      "projected_krw": 216128,
       "confirmed_krw": 0
     },
     "2027-09": {
       "actual_krw": 0,
-      "projected_krw": 216808,
+      "projected_krw": 216196,
       "confirmed_krw": 0
     },
     "2024-02": {
-      "actual_krw": 479903,
+      "actual_krw": 481612,
       "projected_krw": 0,
       "confirmed_krw": 0
     },
     "2024-04": {
-      "actual_krw": 2036654,
+      "actual_krw": 2043902,
       "projected_krw": 0,
       "confirmed_krw": 0
     },
     "2024-05": {
-      "actual_krw": 1748159,
+      "actual_krw": 1754381,
       "projected_krw": 0,
       "confirmed_krw": 0
     },
     "2024-07": {
-      "actual_krw": 1292560,
+      "actual_krw": 1297159,
       "projected_krw": 0,
       "confirmed_krw": 0
     },
     "2024-08": {
-      "actual_krw": 936799,
+      "actual_krw": 940133,
       "projected_krw": 0,
       "confirmed_krw": 0
     },
     "2024-10": {
-      "actual_krw": 1025054,
+      "actual_krw": 1028701,
       "projected_krw": 0,
       "confirmed_krw": 0
     },
     "2024-11": {
-      "actual_krw": 1383887,
+      "actual_krw": 1388811,
       "projected_krw": 0,
       "confirmed_krw": 0
     },
     "2025-02": {
-      "actual_krw": 809538,
+      "actual_krw": 812420,
       "projected_krw": 0,
       "confirmed_krw": 0
     },
     "2025-04": {
-      "actual_krw": 462220,
+      "actual_krw": 463866,
       "projected_krw": 0,
       "confirmed_krw": 0
     },
     "2025-05": {
-      "actual_krw": 951057,
+      "actual_krw": 954441,
       "projected_krw": 0,
       "confirmed_krw": 0
     },
     "2025-07": {
-      "actual_krw": 692334,
+      "actual_krw": 694798,
       "projected_krw": 0,
       "confirmed_krw": 0
     },
     "2025-08": {
-      "actual_krw": 442444,
+      "actual_krw": 444020,
       "projected_krw": 0,
       "confirmed_krw": 0
     },
     "2025-10": {
-      "actual_krw": 565499,
+      "actual_krw": 567510,
       "projected_krw": 0,
       "confirmed_krw": 0
     },
     "2025-11": {
-      "actual_krw": 351112,
+      "actual_krw": 352361,
       "projected_krw": 0,
       "confirmed_krw": 0
     },
     "2026-02": {
-      "actual_krw": 224737,
+      "actual_krw": 225538,
       "projected_krw": 0,
       "confirmed_krw": 0
     },
     "2026-04": {
-      "actual_krw": 288322,
+      "actual_krw": 289346,
       "projected_krw": 0,
       "confirmed_krw": 0
     },
     "2026-05": {
-      "actual_krw": 250951,
+      "actual_krw": 251844,
       "projected_krw": 0,
       "confirmed_krw": 0
     },
     "2026-07": {
-      "actual_krw": 246163,
+      "actual_krw": 247039,
       "projected_krw": 0,
       "confirmed_krw": 0
     },
     "2026-08": {
-      "actual_krw": 222174,
+      "actual_krw": 222964,
       "projected_krw": 0,
       "confirmed_krw": 0
     },
     "2026-10": {
-      "actual_krw": 193754,
-      "projected_krw": 95431,
+      "actual_krw": 194444,
+      "projected_krw": 95770,
       "confirmed_krw": 0
     },
     "2026-11": {
-      "actual_krw": 0,
-      "projected_krw": 120776,
+      "actual_krw": 21695,
+      "projected_krw": 95770,
       "confirmed_krw": 0
     },
     "2027-01": {
       "actual_krw": 0,
-      "projected_krw": 120776,
+      "projected_krw": 119820,
       "confirmed_krw": 0
     },
     "2027-02": {
       "actual_krw": 0,
-      "projected_krw": 120776,
+      "projected_krw": 119820,
       "confirmed_krw": 0
     },
     "2027-04": {
       "actual_krw": 0,
-      "projected_krw": 120776,
+      "projected_krw": 119820,
       "confirmed_krw": 0
     },
     "2027-05": {
       "actual_krw": 0,
-      "projected_krw": 120776,
+      "projected_krw": 119820,
       "confirmed_krw": 0
     },
     "2027-07": {
       "actual_krw": 0,
-      "projected_krw": 120776,
+      "projected_krw": 119820,
       "confirmed_krw": 0
     },
     "2027-08": {
       "actual_krw": 0,
-      "projected_krw": 120776,
+      "projected_krw": 136291,
       "confirmed_krw": 0
     },
     "2027-10": {
       "actual_krw": 0,
-      "projected_krw": 120776,
+      "projected_krw": 127399,
       "confirmed_krw": 0
     },
     "2027-11": {
       "actual_krw": 0,
-      "projected_krw": 120776,
+      "projected_krw": 119820,
       "confirmed_krw": 0
     },
     "2025-01": {
-      "actual_krw": 679336,
+      "actual_krw": 681754,
       "projected_krw": 0,
       "confirmed_krw": 0
     },
     "2026-01": {
-      "actual_krw": 191594,
+      "actual_krw": 192276,
       "projected_krw": 0,
       "confirmed_krw": 0
     },
-    "2023-11": {
-      "actual_krw": 430736,
-      "projected_krw": 0,
+    "2027-12": {
+      "actual_krw": 0,
+      "projected_krw": 1232,
       "confirmed_krw": 0
     },
     "2024-01": {
-      "actual_krw": 1076040,
+      "actual_krw": 1079870,
       "projected_krw": 0,
       "confirmed_krw": 0
     }
